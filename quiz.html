@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Emna Ben Romdhane - Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="titre-site">Emna B.R.</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html" class="actif">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Quiz : les bases du web</h2>
+            <p>Réponds aux 10 questions puis clique sur « Valider » pour connaître ta note.</p>
+            <form id="quizForm">
+                <fieldset class="question">
+                    <legend>Question 1 : Que signifie HTML ?</legend>
+                    <label><input type="radio" name="q1" value="0"/> HyperText Markup Language</label><br/>
+                    <label><input type="radio" name="q1" value="1"/> High Tech Modern Language</label><br/>
+                    <label><input type="radio" name="q1" value="2"/> HyperText Machine Language</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 2 : Quelle balise donne le titre le plus important d'une page ?</legend>
+                    <label><input type="radio" name="q2" value="0"/> &lt;head&gt;</label><br/>
+                    <label><input type="radio" name="q2" value="1"/> &lt;h1&gt;</label><br/>
+                    <label><input type="radio" name="q2" value="2"/> &lt;title&gt;</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 3 : Quel attribut donne le texte alternatif d'une image ?</legend>
+                    <label><input type="radio" name="q3" value="0"/> src</label><br/>
+                    <label><input type="radio" name="q3" value="1"/> title</label><br/>
+                    <label><input type="radio" name="q3" value="2"/> alt</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 4 : Quelle balise sémantique contient le menu de navigation ?</legend>
+                    <label><input type="radio" name="q4" value="0"/> &lt;nav&gt;</label><br/>
+                    <label><input type="radio" name="q4" value="1"/> &lt;menu&gt;</label><br/>
+                    <label><input type="radio" name="q4" value="2"/> &lt;div&gt;</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 5 : Que signifie CSS ?</legend>
+                    <label><input type="radio" name="q5" value="0"/> Creative Style System</label><br/>
+                    <label><input type="radio" name="q5" value="1"/> Cascading Style Sheets</label><br/>
+                    <label><input type="radio" name="q5" value="2"/> Computer Style Sheets</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 6 : Quelle propriété CSS change la couleur du texte ?</legend>
+                    <label><input type="radio" name="q6" value="0"/> text-color</label><br/>
+                    <label><input type="radio" name="q6" value="1"/> font-color</label><br/>
+                    <label><input type="radio" name="q6" value="2"/> color</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 7 : Quelle propriété CSS arrondit les coins d'un élément ?</legend>
+                    <label><input type="radio" name="q7" value="0"/> border-radius</label><br/>
+                    <label><input type="radio" name="q7" value="1"/> corner-style</label><br/>
+                    <label><input type="radio" name="q7" value="2"/> round-border</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 8 : Quel protocole relie un navigateur et un serveur web ?</legend>
+                    <label><input type="radio" name="q8" value="0"/> FTP</label><br/>
+                    <label><input type="radio" name="q8" value="1"/> HTTP</label><br/>
+                    <label><input type="radio" name="q8" value="2"/> SMTP</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 9 : Quel langage ajoute de l'interactivité aux pages web ?</legend>
+                    <label><input type="radio" name="q9" value="0"/> HTML</label><br/>
+                    <label><input type="radio" name="q9" value="1"/> CSS</label><br/>
+                    <label><input type="radio" name="q9" value="2"/> JavaScript</label><br/>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>Question 10 : Comment relier une feuille de style externe à une page ?</legend>
+                    <label><input type="radio" name="q10" value="0"/> &lt;link rel='stylesheet' href='style.css'&gt;</label><br/>
+                    <label><input type="radio" name="q10" value="1"/> &lt;style src='style.css'&gt;</label><br/>
+                    <label><input type="radio" name="q10" value="2"/> &lt;css href='style.css'&gt;</label><br/>
+                </fieldset>
+
+                <button type="button" class="bouton" onclick="corriger()">Valider</button>
+            </form>
+            <div id="resultat"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Emna Ben Romdhane - Étudiante à l'IIT, Sfax</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>
